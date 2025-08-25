@@ -1,0 +1,18 @@
+{
+  "use_wake_word": false,
+  "wake_keywords": ["jarvis"],
+
+  "use_offline_stt": true,
+  "stt_mode": "auto",                   
+
+  "provider_default": "youtube",
+  "guarded_actions": ["shutdown", "send email"],
+  "voice_speed": 155,
+  "voice_volume": 0.8,
+
+  "vosk_model": "en-in",
+  "vosk_models": {
+    "hi": "models/vosk-hi",
+    "en-in": "models/vosk-en-in"
+  }
+}
